@@ -1,0 +1,110 @@
+body{
+    background-color:goldenrod;
+    color:black;
+}
+.renard{
+    color: goldenrod;
+     font-size: 30PX;
+       display: inline-block;
+    background: #2e0707;
+    border: 1px solid #3c18a0;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    transition: transform 0.2s ease;
+    
+}
+.mongolfiere{
+    color: rgb(16, 143, 194);
+     font-size: 30PX;
+       display: inline-block;
+    background: #2e0707;
+    border: 1px solid #5ff718;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    transition: transform 0.2s ease;
+}
+.jagua{
+    color: darkkhaki;
+     font-size: 30PX;
+       display: inline-block;
+    background:#2e0707;
+    border: 1px solid #ddd;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    transition: transform 0.2s ease;
+}
+.robot{
+    color: aquamarine;
+    font-size: 30PX;
+    transform: translate3d(23px);
+      display: inline-block;
+    background: #2e0707;
+    border: 1px solid #ddd;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    transition: transform 0.2s ease;
+}
+.voyages{
+    color: rgb(23, 194, 23);
+}
+.animaux{
+    color: red;
+}
+.fleurs{
+    color: yellow;
+}
+.text{
+    background-color: blue;
+}
+.titre{
+    font-weight: 100;
+    padding-bottom: 12cqmax;
+    font-style: italic;
+    text-align: center;
+    background-color: aqua;
+    color: black;
+    text-align: center;
+}
+.image:hover{
+    transform: translateZ(100px);
+    animation-delay: 3s;
+    
+}
+.button{
+    color: aqua;
+    background-color: black;
+    padding-bottom: 2cqmax;
+}
+.Effacer{
+    color: rgb(197, 13, 28);
+    background-color: black
+}
+.Envoiyer{
+     color: rgb(197, 13, 28);
+    background-color: black
+}
+.h1{
+    border: 1px solid #ddd;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    width: 450px;
+    display: inline-block;
+}
+.footer¨{
+    background-color: darkred;
+}
+.h2{
+    color: gold;
+}
+.renardo{
+    background-color: orange;
+}
